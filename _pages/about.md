@@ -9,7 +9,7 @@ redirect_from:
 ---
 Latest Update
 =====
-I am looking for students that are **SELF-MOTIVATED** and with **TEAMWORK SPIRIT** to join us for realizing futuristic systems and uncovering cutting-edge security insights on the area of autonomous driving security, voice security, AIoT and ubiquitous security. Both students that intend to practise their research skills, or want to pursue Ph.D. and master degrees, are welcome!
+I am looking for students that are **SELF-MOTIVATED** and with **TEAMWORK SPIRIT** to join us for realizing futuristic systems and uncovering cutting-edge security insights on the area of multi-modal large model safety and security, intelligent systems and AIoT security. Both students that intend to practise their research skills, or want to pursue Ph.D. and master degrees, are welcome!
 
 Brief Biography
 =====
@@ -17,7 +17,7 @@ Brief Biography
 
 Research Interests
 ======
-His research interests include intelligent voice security, autonomous driving security, IoT security, and ubiquitous computing. The main work is to employ signal processing and deep learning techniques to realize interesting and futuristic systems and applications, as well as explore their security vulnerabilities underlying these techniques and applications and provide cutting-edge protection mechanism for these systems. 
+His research interests include intelligent sytems security, multi-modal large model safety and security, IoT security, and ubiquitous computing. The main work is to employ signal processing and deep learning techniques to realize interesting and futuristic systems and applications, as well as explore their security vulnerabilities underlying these techniques and applications and provide cutting-edge protection mechanism for these systems. 
 
 Currently, I lead the Mobile and Ubiquitous Security Lab (MUSLab), whose name not only embeds the research area, but also indicates the Muses goddess that gives us the sixth sense in researches. Some of our works' code and data are in the repo [zju-muslab](https://github.com/zju-muslab), and our preprints are in [arXiv](https://arxiv.org/a/lu_l_2.html).
 
