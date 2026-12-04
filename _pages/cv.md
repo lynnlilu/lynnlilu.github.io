@@ -403,6 +403,7 @@ Professional Services
   * Deputy Secretary-general of Technical Committee in Zhejiang Cyber Space Security Association (2021-2024)
 * Editorial Board Member: 
   * Associate Editor of IEEE Transactions on Information Forensics and Security
+  * Associate Editor of IEEE Transactions on Dependable and Secure Computing
   * Associate Editor of Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT/UbiComp)
   * Editorial Board Member of Journal of Networking and Network Applications
   * Young Editorial Board Member of Chinese Journal of Network and Information Security
