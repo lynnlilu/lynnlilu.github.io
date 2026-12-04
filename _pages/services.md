@@ -15,7 +15,7 @@ Academic Organization Service
 Editorial Board Member
 ======
 * Associate Editor of [IEEE Transactions on Information Forensics and Security](https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security/editorial-board) (IEEE T-IFS)
-* Associate Editor of IEEE Transactions on Dependable and Secure Computing (IEEE TDSC)
+* Associate Editor of [IEEE Transactions on Dependable and Secure Computing](https://www.computer.org/csdl/journal/tq/about/107350?title=Editorial%20Board&periodical=IEEE%20Transactions%20on%20Dependable%20and%20Secure%20Computing) (IEEE TDSC)
 * Associate Editor of [Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies](https://dl.acm.org/journal/imwut/editorial-board) (ACM IMWUT/UbiComp)
 * Editorial Board Member of [Journal of Networking and Network Applications](https://iecscience.org/journals/J-NaNA) (J-NaNA)
 * Young Editorial Board Member of Chinese Journal of Network and Information Security
