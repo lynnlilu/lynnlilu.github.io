@@ -25,6 +25,8 @@ Currently, I lead the Mobile and Ubiquitous Security Lab (MUSLab), whose name no
 
 News
 =====
+\[Dec. 2026\] I have become an Associate Editor of IEEE Transactions on Dependable and Secure Computing.
+
 \[Oct. 2026\] One paper was accepted by CCF TPCI, which was completed by my advised Ph.D. student Yuli Wu. Congratulations!
 
 \[Jul. 2026\] One paper was accepted by ACM MM, which was completed by my asvised Ph.D. student Junhao Wang. Congratulations!
