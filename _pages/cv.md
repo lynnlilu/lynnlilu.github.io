@@ -35,7 +35,7 @@ Publications
 ======
 I have published over 80 papers on peer-reviewed conferences and journals.
 ## Journal Papers
-[**J35, TMC, CCF-A**]	Junhao Wang, **Li Lu**\*, Zhongjie Ba, Feng Lin, Kui Ren. [U-Live: Towards Practical Voice Liveness Detection via Self-supervised Multimodal Learning](https://lynnlilu.github.io/publication/2026-12-journal-ulive-tmc). *IEEE Transactions on Mobile Computing*. 2026. doi: to appear. 
+[**J35, TMC, CCF-A**]	Junhao Wang, **Li Lu**\*, Zhongjie Ba, Feng Lin, Kui Ren. [U-Live: Towards Practical Voice Liveness Detection via Self-supervised Multimodal Learning](https://lynnlilu.github.io/publication/2026-12-journal-ulive-tmc). *IEEE Transactions on Mobile Computing*. 2026. doi: [10.1109/TMC.2026.3765015](https://www.doi.org/10.1109/TMC.2026.3765015). 
 
 [**J34, TMC, CCF-A**]	Qianniu Chen, **Li Lu**\*, Meng Chen, Jiadi Yu, Zhongjie Ba, Feng Lin, Peng Cheng, Kui Ren. [Rethinking Practical Adversarial Example Attack on Speaker Recognition in Physical Domain](https://lynnlilu.github.io/publication/2026-07-journal-phytalker-tmc). *IEEE Transactions on Mobile Computing*, 25(11):19859–19873. 2026. doi: [10.1109/TMC.2026.3709188](https://www.doi.org/10.1109/TMC.2026.3709188). 
 
