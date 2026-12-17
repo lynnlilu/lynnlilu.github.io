@@ -225,8 +225,9 @@ Featured Publications
 
 Professional Services
 ======
-* Editorial Board Member: IEEE Transactions on Information Forensics and Security, Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT/UbiComp), Journal of Networking and Network Applications.
-* Technical Program Committee: USENIX Security 2025-2027, IEEE INFOCOM 2022-2027, AAAI 2026-2027, CVPR 2026, ACM MM 2026, IEEE/ACM IWQoS 2021/2023-2026, IEEE ICDCS 2022-2023, USENIX VehicleSec 2025-2026, etc.
+* Editorial Board Member: IEEE TIFS, IEEE TDSC, ACM IMWUT/UbiComp, J-NaNA.
+* Area Chair: ACM MM 2027, ACM BCB 2026.
+* Technical Program Committee: USENIX Security 2025-2027, IEEE INFOCOM 2022-2027, AAAI 2026-2027, CVPR 2026, IEEE/ACM IWQoS 2021/2023-2026, IEEE ICDCS 2022-2023/2027, USENIX VehicleSec 2025-2027, etc.
 * Academic Organization Service: Executive Committee Member in CCF TC on Network and System Security, TC on Pervasive Computing and TC on Internet of Things, Member of IEEE VTS TC on Autonomous Vehicles, etc.
 
 [//]: # (* Reviewer: IEEE Transactions on Dependable and Secure Computing, IEEE Transactions on Mobile Computing, IEEE/ACM Transactions on Networking, IEEE Transactions on Services Computing, IEEE Transactions on Computers, ACM Computing Surveys, Computer Science Review, ACL, IEEE ICASSP, etc.)

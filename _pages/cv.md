@@ -412,6 +412,7 @@ Professional Services
 * Award Committee:
   * IEEE ICC 2026 [**CCF-C**]
 * Area Chair: 
+  * ACM MM 2027 [**CCF-A**]
   * ACM BCB 2026
 * Technical Program Committee: 
   * USENIX Security 2025-2027 [**Top four, CCF-A**]

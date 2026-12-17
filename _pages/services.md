@@ -27,6 +27,7 @@ Award Committee Member
 Area Chair & Technical Program Committee Member
 ======
 * Area Chair
+  * ACM International Conference on Multimedia (ACM MM 2027)
   * ACM Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM BCB 2026)
 
 * Technical Program Committee Member
