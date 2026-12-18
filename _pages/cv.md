@@ -106,6 +106,10 @@ I have published over 80 papers on peer-reviewed conferences and journals.
 [**J1, Smart Health**] Cong Shi, **Li Lu**, Jian Liu, Yan Wang, Yingying Chen, Jiadi Yu. mPose: Environment- and Subject-Agnostic 3D Skeleton Posture Reconstruction Leveraging a Single mmWave Device. *Smart Health*, 23:100228:1-100228:14. 2022. doi: [10.1016/j.smhl.2021.100228](https://doi.org/10.1016/j.smhl.2021.100228).
 
 ## Conference Papers
+[**C53, INFOCOM, CCF-A**]	Tao Liu, Qiben Yan, Xiangyu Xu, Shaofeng Li, Guangchi Liu, **Li Lu**. Beyond the Lips: Cheek-Based Speech Eavesdropping via Rolling-Shutter Cameras. *Proceedings of IEEE INFOCOM*. Honolulu, HI, USA. 2027. doi: to appear.
+
+[**C52, INFOCOM, CCF-A**]	Hao Kong, Hongjin Wang, Xiangyu Xu, **Li Lu**, Liming Xin, Jiadi Yu. mmStroke: Single-mmWave Radar Keystroke Inference via Back-Surface Vibration Sensing. *Proceedings of IEEE INFOCOM*. Honolulu, HI, USA. 2027. doi: to appear.
+
 [**C51, S&P, CCF-A**] Meng Chen, Kun Wang, **Li Lu**\*, Jiaheng Zhang, Tianwei Zhang. [Hijacking Large Audio-Language Models via Context-Agnostic and Imperceptible Auditory Prompt Injection](https://lynnlilu.github.io/publication/2026-05-conference-AudioHijack-sp). *Proceedings of IEEE S&P*. pp. 310-328. San Francisco, CA, USA. 2026. doi: [10.1109/SP63933.2026.00214](https://doi.org/10.1109/SP63933.2026.00214).
 
 [**C50, MM, CCF-A**] Junhao Wang, Kun Wang, **Li Lu**\*, Chong Zhang, Peng Cheng, Zhongjie Ba, Kui Ren. [PDetective: Beyond Shallow Artifacts in Partial Deepfake Speech Detection](ttps://lynnlilu.github.io/publication/2026-07-conference-PDetective-mm). *Proceedings of ACM MM*. pp. 10163-10172. Rio de Janeiro, Brazil. 2026. doi: [10.1145/3767308.3835715](https://www.doi.org/10.1145/3767308.3835715).
