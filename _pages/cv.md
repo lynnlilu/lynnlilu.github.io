@@ -33,7 +33,7 @@ Education Background
 
 Publications
 ======
-I have published over 80 papers on peer-reviewed conferences and journals.
+I have published over 90 papers on peer-reviewed conferences and journals.
 ## Journal Papers
 [**J35, TMC, CCF-A**]	Junhao Wang, **Li Lu**\*, Zhongjie Ba, Feng Lin, Kui Ren. [U-Live: Towards Practical Voice Liveness Detection via Self-supervised Multimodal Learning](https://lynnlilu.github.io/publication/2026-12-journal-ulive-tmc). *IEEE Transactions on Mobile Computing*. 2026. doi: [10.1109/TMC.2026.3765015](https://www.doi.org/10.1109/TMC.2026.3765015). 
 
