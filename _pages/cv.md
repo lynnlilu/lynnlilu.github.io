@@ -120,9 +120,9 @@ I have published over 80 papers on peer-reviewed conferences and journals.
 
 [**C47, AAAI, CCF-A**] Zhongjie Ba, Liang Yi, Peng Cheng, Qingcao Li, Qinglong Wang, **Li Lu**. Beyond Content: A Comprehensive Speech Toxicity Dataset and Detection Framework Incorporating Paralinguistic Cues. *Proceedings of AAAI*. 40(1):21-29. Singapore. 2026. doi: [10.1609/aaai.v40i1.36960](https://www.doi.org/10.1609/aaai.v40i1.36960). 
 
-[**C46, MM, CCF-A**] Zheng Guo, Xiaobai Li, Jieyi Ge, Hao Zou, Jing Zheng, **Li Lu**, Feng Lin, Jingwen Feng, Ying Chen, Youchen Luo. RemoPhysEmo: A Multimodal Emotion Dataset with Remotely Sensed Physiological Signals via Video and Radar. *Proceedings of ACM MM*. Rio de Janeiro, Brazil. 2026. doi: [10.1145/3767308.3838666](https://www.doi.org/10.1145/3767308.3838666).
+[**C46, MM, CCF-A**] Zheng Guo, Xiaobai Li, Jieyi Ge, Hao Zou, Jing Zheng, **Li Lu**, Feng Lin, Jingwen Feng, Ying Chen, Youchen Luo. RemoPhysEmo: A Multimodal Emotion Dataset with Remotely Sensed Physiological Signals via Video and Radar. *Proceedings of ACM MM*. pp. 16746-16752. Rio de Janeiro, Brazil. 2026. doi: [10.1145/3767308.3838666](https://www.doi.org/10.1145/3767308.3838666).
 
-[**C45, Interspeech, CCF-B**] Miao He, Peng Cheng, Zhongjie Ba, Qing Wen, **Li Lu**, Xin Yang, Kui Ren. Task-Aware Joint Pruning and Distillation for Efficient Audio Deepfake Detection. *Proceedings of ISCA Interspeech*. Sydney, Australia. 2026. doi: to appear.
+[**C45, Interspeech, CCF-B**] Miao He, Peng Cheng, Zhongjie Ba, Qing Wen, **Li Lu**, Xin Yang, Kui Ren. Task-Aware Joint Pruning and Distillation for Efficient Audio Deepfake Detection. *Proceedings of ISCA Interspeech*. pp. 2397-2402. Sydney, Australia. 2026. doi: [10.21437/Interspeech.2026-1766](https://www.doi.org/10.21437/Interspeech.2026-1766).
 
 [**C44, CBD, EI**] Zheng Yan, Hao Kong, **Li Lu**\*. From Natural Language to Driving Scenarios: Agentic Generation for Scenario-Based Testing. *Proceedings of CBD*. Kunming, China. 2026. doi: to appear.
 
