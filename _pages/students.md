@@ -15,7 +15,7 @@ Ph.D. Students
 * Yihe Zhang (章怿贺)
   * Duration: 2023-present
   * Research Interest: Software Security for Intelligent Driving Systems
-  * Publications on: IEEE/ACM IWQoS
+  * Publications on: IEEE/ACM ICSE, IEEE/ACM IWQoS
 * Jingwen Feng (冯静雯)
   * Duration: 2023-present
   * Research Interests: Biometric Security
