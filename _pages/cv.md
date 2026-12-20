@@ -106,6 +106,8 @@ I have published over 90 papers on peer-reviewed conferences and journals.
 [**J1, Smart Health**] Cong Shi, **Li Lu**, Jian Liu, Yan Wang, Yingying Chen, Jiadi Yu. mPose: Environment- and Subject-Agnostic 3D Skeleton Posture Reconstruction Leveraging a Single mmWave Device. *Smart Health*, 23:100228:1-100228:14. 2022. doi: [10.1016/j.smhl.2021.100228](https://doi.org/10.1016/j.smhl.2021.100228).
 
 ## Conference Papers
+[**C54, ICSE, CCF-A**] Yihe Zhang, **Li Lu**\*, Kun Wang, Haocheng Yu, Zizheng Li, Hao Kong, Lingfeng Bao, Xiaohang Wang, Feng Lin, Kui Ren. [LLMutate: Adaptive LLM-Driven Mutation for Kernel Fuzzing](https://lynnlilu.github.io/publication/2027-04-conference-LLMutate). *Proceedings of IEEE/ACM ICSE*. Dublin, Ireland. 2027. doi: to appear. 
+
 [**C53, INFOCOM, CCF-A**]	Tao Liu, Qiben Yan, Xiangyu Xu, Shaofeng Li, Guangchi Liu, **Li Lu**. Beyond the Lips: Cheek-Based Speech Eavesdropping via Rolling-Shutter Cameras. *Proceedings of IEEE INFOCOM*. Honolulu, HI, USA. 2027. doi: to appear.
 
 [**C52, INFOCOM, CCF-A**]	Hao Kong, Hongjin Wang, Xiangyu Xu, **Li Lu**, Liming Xin, Jiadi Yu. mmStroke: Single-mmWave Radar Keystroke Inference via Back-Surface Vibration Sensing. *Proceedings of IEEE INFOCOM*. Honolulu, HI, USA. 2027. doi: to appear.
