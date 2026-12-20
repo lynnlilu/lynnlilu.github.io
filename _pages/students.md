@@ -9,12 +9,12 @@ Ph.D. Students
 ======
 * Junhao Wang (王俊皓)
   * Duration: 2021-present
-  * Research Interests: Multi-modal Biometric Anti-spoofing
+  * Research Interests: Multi-modal Biometric Safety and Security
   * Award: Cybersecurity College Student Innovation Funding Program
   * Publications on: ACM MM, IEEE TIFS, IEEE TMC, IEEE ICASSP
 * Yihe Zhang (章怿贺)
   * Duration: 2023-present
-  * Research Interest: Software Security for Intelligent Driving Systems
+  * Research Interest: System and Software Security
   * Publications on: IEEE/ACM ICSE, IEEE/ACM IWQoS
 * Jingwen Feng (冯静雯)
   * Duration: 2023-present
@@ -22,7 +22,7 @@ Ph.D. Students
   * Publications on: Journal of Zhejiang University (Engineering Science), IEEE S&P
 * Yuli Wu (吴玉立)
   * Duration: 2024-present
-  * Research Interests: Safety of Intended Function for Autonomous Driving
+  * Research Interests: Safety and Security of Physical AI
   * Publications on: CCF TPCI, IEEE ICC
 
 [//]: # (* Abdul Basit)
@@ -40,7 +40,7 @@ Master Students
 ======
 * Xiaodi Zhao (赵小迪)
   * Duration: 2023-present
-  * Research Interest: AIGC watermarking
+  * Research Interest: Audio Steganography
   * Publications on: IEEE IJCNN
 * Jiacheng Jin (金佳成)
   * Duration: 2024-present
@@ -49,11 +49,11 @@ Master Students
   * Award: Best Paper Runner-up Award of IEEE/ACM IWQoS
 * Zheng Yan (闫政)
   * Duration: 2025-present
-  * Research Interest: Autonomous Driving Security
+  * Research Interest: SOTIF for Autonomous Driving
   * Publications on: CBD, IEEE TIFS
 * Hongshuo Jin (金鸿硕)
   * Duration: 2025-present
-  * Research Interest: Audio Deepfake Detection
+  * Research Interest: LALM Defense
 * Xuefei Bi (毕雪飞)
   * Duration: 2026-present
   * Research Interest: Attack and Defense on LALM
